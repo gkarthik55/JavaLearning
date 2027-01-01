@@ -38,7 +38,7 @@ class MyThreadB extends Thread
 	}
 }
 
-public class JavaExample_6_MultiThreading_SynchronizedBlock
+public class SynchronizedBlockDemo
 {
 	public static void main(String args[])
 	{
